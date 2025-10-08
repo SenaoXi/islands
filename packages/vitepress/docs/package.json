@@ -23,10 +23,10 @@
     "@nolebase/vitepress-plugin-enhanced-mark": "^2.18.2",
     "@vitejs/plugin-react-swc": "^3.9.0",
     "del-cli": "^6.0.0",
-    "eslint": "^9.34.0",
+    "eslint": "^9.37.0",
     "vitepress": "^1.6.3",
     "vitepress-plugin-group-icons": "^1.6.3",
-    "vitepress-plugin-llms": "^1.7.3",
+    "vitepress-plugin-llms": "^1.8.0",
     "wait-on": "^8.0.4"
   }
 }
