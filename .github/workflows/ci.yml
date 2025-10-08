@@ -140,7 +140,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: build-dist
-          path: .
+          path: packages/
 
       # Build if artifacts not available (CI-only changes)
       - name: Build Packages
@@ -212,7 +212,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: build-dist
-          path: .
+          path: packages/
 
       # Build only for non-Linux or when artifacts unavailable
       - name: Build Packages
@@ -272,7 +272,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: build-dist
-          path: .
+          path: packages/
 
       - name: Build Docs
         run: pnpm docs:build
