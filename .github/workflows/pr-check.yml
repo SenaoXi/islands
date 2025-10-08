@@ -87,7 +87,7 @@ jobs:
 
       # Create PR comment
       - name: Comment PR
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         with:
           script: |
             const fs = require('fs');
@@ -144,7 +144,7 @@ jobs:
 
       # Automatically add labels
       - name: Add Labels
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         with:
           script: |
             const labels = [];
