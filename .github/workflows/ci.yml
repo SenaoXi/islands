@@ -137,7 +137,7 @@ jobs:
       # Download artifacts if available (when src files changed)
       - name: Download Build Artifacts
         if: needs.build-artifacts.result == 'success'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v5
         with:
           name: build-dist
           path: .
@@ -209,7 +209,7 @@ jobs:
       # Download pre-built artifacts for Linux environments
       - name: Download Build Artifacts
         if: matrix.use-artifacts == true
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v5
         with:
           name: build-dist
           path: .
@@ -269,7 +269,7 @@ jobs:
 
       # Download pre-built packages
       - name: Download Build Artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v5
         with:
           name: build-dist
           path: .
