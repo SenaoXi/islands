@@ -36,7 +36,7 @@ jobs:
       pull-requests: read # Required by Gitleaks to access PR commits
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
@@ -95,7 +95,7 @@ jobs:
       critical_count: ${{ steps.audit.outputs.critical_count }}
       high_count: ${{ steps.audit.outputs.high_count }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Setup Environment
         uses: ./.github/actions/setup-env
@@ -224,7 +224,7 @@ jobs:
     outputs:
       updates_available: ${{ steps.outdated.outputs.updates_available }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Setup Environment
         uses: ./.github/actions/setup-env
@@ -337,7 +337,7 @@ jobs:
     outputs:
       has_incompatible: ${{ steps.license.outputs.has_incompatible }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Setup Environment
         uses: ./.github/actions/setup-env
@@ -412,7 +412,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Setup Environment
         uses: ./.github/actions/setup-env
