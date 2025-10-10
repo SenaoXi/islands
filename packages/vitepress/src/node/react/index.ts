@@ -50,8 +50,6 @@ import { bundleMultipleComponentsForBrowser } from './build/bundleMultipleCompon
 import { bundleMultipleComponentsForSSR } from './build/bundleMultipleComponentsForSSR';
 import { ReactRenderController } from './react-render-controller';
 
-console.log('react');
-
 interface ClientRuntimeMetafile {
   fileName: string;
   content: string;
