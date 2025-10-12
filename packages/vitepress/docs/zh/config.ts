@@ -3,6 +3,7 @@ import type { DefaultTheme, LocaleSpecificConfig } from 'vitepress';
 
 const __require = createRequire(import.meta.url);
 const pkg = __require('@docs-islands/vitepress/package.json');
+console.log('github ci test!');
 
 const vitepressConfig: LocaleSpecificConfig<DefaultTheme.Config> & {
   label: string;
