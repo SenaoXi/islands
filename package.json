@@ -64,7 +64,8 @@
     "tsx": "catalog:dev",
     "del-cli": "catalog:dev",
     "husky": "catalog:dev",
-    "@playwright/test": "catalog:test"
+    "@playwright/test": "catalog:test",
+    "pathe": "catalog:dev"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,vue,mjs,cjs}": [

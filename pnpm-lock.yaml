@@ -252,6 +252,9 @@ importers:
       lint-staged:
         specifier: catalog:dev
         version: 16.2.1
+      pathe:
+        specifier: catalog:dev
+        version: 2.0.3
       prettier:
         specifier: catalog:format
         version: 3.5.3
