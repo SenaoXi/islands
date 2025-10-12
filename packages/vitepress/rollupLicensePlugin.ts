@@ -8,7 +8,7 @@ type LoadPlugin = Plugin['load'];
 type GetHandler<T> = T extends { handler: infer H } ? H : T;
 type PluginContext = ThisParameterType<GetHandler<NonNullable<LoadPlugin>>>;
 
-// Keep in sync with github ci workflow: https://github.com/XiSenao/docs-islands/blob/main/.github/workflows/dependency-review.yml
+// Keep in sync with github ci workflow: https://github.com/SenaoXi/islands/blob/main/.github/workflows/dependency-review.yml
 const ALLOWED_LICENSES = new Set(['MIT', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC']);
 
 export default function licensePlugin(

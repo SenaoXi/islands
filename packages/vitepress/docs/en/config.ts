@@ -28,11 +28,11 @@ const vitepressConfig: LocaleSpecificConfig<DefaultTheme.Config> & {
         items: [
           {
             text: 'Changelog',
-            link: 'https://github.com/XiSenao/docs-islands/blob/main/packages/vitepress/CHANGELOG.md'
+            link: 'https://github.com/SenaoXi/islands/blob/main/packages/vitepress/CHANGELOG.md'
           },
           {
             text: 'Contributing',
-            link: 'https://github.com/XiSenao/docs-islands/blob/main/.github/CONTRIBUTING.md'
+            link: 'https://github.com/SenaoXi/islands/blob/main/.github/CONTRIBUTING.md'
           }
         ]
       }
@@ -44,7 +44,7 @@ const vitepressConfig: LocaleSpecificConfig<DefaultTheme.Config> & {
     socialLinks: [
       {
         icon: 'github',
-        link: 'https://github.com/XiSenao/docs-islands/tree/main/packages/vitepress'
+        link: 'https://github.com/SenaoXi/islands/tree/main/packages/vitepress'
       }
     ]
   }

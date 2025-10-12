@@ -65,7 +65,7 @@ const ChangelogManager = {
         newSection += '### Features\n\n';
         for (const commit of features) {
           const [hash, ...message] = commit.split(' ');
-          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/XiSenao/docs-islands/commit/${hash}))\n`;
+          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/SenaoXi/islands/commit/${hash}))\n`;
         }
         newSection += '\n';
       }
@@ -74,7 +74,7 @@ const ChangelogManager = {
         newSection += '### Bug Fixes\n\n';
         for (const commit of fixes) {
           const [hash, ...message] = commit.split(' ');
-          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/XiSenao/docs-islands/commit/${hash}))\n`;
+          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/SenaoXi/islands/commit/${hash}))\n`;
         }
         newSection += '\n';
       }
@@ -83,7 +83,7 @@ const ChangelogManager = {
         newSection += '### Documentation\n\n';
         for (const commit of docs) {
           const [hash, ...message] = commit.split(' ');
-          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/XiSenao/docs-islands/commit/${hash}))\n`;
+          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/SenaoXi/islands/commit/${hash}))\n`;
         }
         newSection += '\n';
       }
@@ -92,7 +92,7 @@ const ChangelogManager = {
         newSection += '### Maintenance\n\n';
         for (const commit of chores) {
           const [hash, ...message] = commit.split(' ');
-          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/XiSenao/docs-islands/commit/${hash}))\n`;
+          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/SenaoXi/islands/commit/${hash}))\n`;
         }
         newSection += '\n';
       }
@@ -101,7 +101,7 @@ const ChangelogManager = {
         newSection += '### Other Changes\n\n';
         for (const commit of others) {
           const [hash, ...message] = commit.split(' ');
-          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/XiSenao/docs-islands/commit/${hash}))\n`;
+          newSection += `- ${message.join(' ')} ([${hash}](https://github.com/SenaoXi/islands/commit/${hash}))\n`;
         }
         newSection += '\n';
       }

@@ -17,7 +17,7 @@ const vitepressConfig: LocaleSpecificConfig<DefaultTheme.Config> & {
       },
       {
         text: '参与贡献',
-        link: 'https://github.com/XiSenao/docs-islands/blob/main/.github/CONTRIBUTING.zh-CN.md'
+        link: 'https://github.com/SenaoXi/islands/blob/main/.github/CONTRIBUTING.zh-CN.md'
       }
     ],
     footer: {

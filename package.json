@@ -14,7 +14,7 @@
   "homepage": "https://docs.senao.me/docs-islands",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/XiSenao/docs-islands.git"
+    "url": "git+https://github.com/SenaoXi/islands.git"
   },
   "description": "Cross-framework Islands Architecture for documentation sites",
   "keywords": [
@@ -63,7 +63,8 @@
     "vue-tsc": "catalog:dev",
     "tsx": "catalog:dev",
     "del-cli": "catalog:dev",
-    "husky": "catalog:dev"
+    "husky": "catalog:dev",
+    "@playwright/test": "catalog:test"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,vue,mjs,cjs}": [

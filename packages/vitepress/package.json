@@ -22,11 +22,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/XiSenao/docs-islands",
+    "url": "git+https://github.com/SenaoXi/islands",
     "directory": "packages/vitepress"
   },
   "bugs": {
-    "url": "https://github.com/XiSenao/docs-islands/issues"
+    "url": "https://github.com/SenaoXi/islands/issues"
   },
   "homepage": "https://docs.senao.me/docs-islands/vitepress",
   "scripts": {

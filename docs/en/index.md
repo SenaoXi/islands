@@ -11,7 +11,7 @@ hero:
   actions:
     - theme: alt
       text: View on GitHub
-      link: https://github.com/XiSenao/docs-islands
+      link: https://github.com/SenaoXi/islands
 
 features:
   - title: Islands Architecture
