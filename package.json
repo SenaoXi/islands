@@ -9,12 +9,13 @@
   "workspaces": [
     "packages/**",
     "docs",
-    "utils"
+    "utils",
+    "!**/dist"
   ],
   "homepage": "https://docs.senao.me/docs-islands",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SenaoXi/islands.git"
+    "url": "git+https://github.com/XiSenao/docs-islands.git"
   },
   "description": "Cross-framework Islands Architecture for documentation sites",
   "keywords": [
@@ -28,7 +29,7 @@
     "frontend"
   ],
   "scripts": {
-    "build": "pnpm run _run build",
+    "build": "pnpm --filter './packages/plugins/**' build && pnpm --filter '!./packages/plugins/**' build",
     "docs:dev": "sh -c 'pnpm --filter \"@docs-islands/${1:-monorepo}-docs\" docs:dev' --",
     "docs:build": "pnpm run _run docs:build && tsx scripts/merge-docs.ts",
     "docs:preview": "pnpm --filter @docs-islands/monorepo-docs docs:preview",
@@ -38,19 +39,22 @@
     "test:unit": "pnpm run _run test:unit",
     "test:e2e": "pnpm run _run test:e2e",
     "lint": "eslint . --fix --cache --config ./eslint.config.mjs && pnpm -r --parallel run lint",
+    "lint:packages": "pnpm -r --parallel run lint:package",
     "format": "prettier --write --cache .",
     "typecheck": "pnpm -r --parallel run typecheck",
-    "release": "sh -c 'pnpm --filter \"@docs-islands/$0\" release'",
-    "changelog": "sh -c 'pnpm --filter \"@docs-islands/$0\" changelog'",
-    "changelog:preview": "sh -c 'pnpm --filter \"@docs-islands/$0\" changelog:preview'",
+    "release": "sh -c 'PKG=$1; shift; pnpm --filter \"@docs-islands/$PKG\" release \"$@\"' _",
+    "changelog": "sh -c 'PKG=$1; shift; pnpm --filter \"@docs-islands/$PKG\" changelog \"$@\"' _",
+    "changelog:preview": "sh -c 'PKG=$1; shift; pnpm --filter \"@docs-islands/$PKG\" changelog:preview \"$@\"' _",
     "clean": "pnpm run _run clean && del-cli node_modules .eslintcache",
     "_run": "sh -c 'SCRIPT=$1; shift; if [ $# -eq 0 ]; then pnpm -r --parallel --if-present run $SCRIPT; else pnpm --filter \"@docs-islands/$1\" $SCRIPT; fi' _",
+    "preinstall": "npx only-allow pnpm",
     "prepare": "husky"
   },
   "dependencies": {
     "vite": "catalog:prod",
     "tinyglobby": "catalog:prod"
   },
+  "//": "@playwright/test is a shared test infrastructure for E2E testing across all framework packages. Individual packages also declare it in their own package.json to maintain dependency completeness, while the root declaration ensures CI can execute playwright commands.",
   "devDependencies": {
     "@types/node": "catalog:dev",
     "eslint": "catalog:lint",

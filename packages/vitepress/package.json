@@ -1,6 +1,6 @@
 {
   "name": "@docs-islands/vitepress",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "license": "MIT",
   "author": "Senao Xi",
@@ -22,16 +22,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SenaoXi/islands",
+    "url": "git+https://github.com/SenaoXi/islands.git",
     "directory": "packages/vitepress"
   },
   "bugs": {
     "url": "https://github.com/SenaoXi/islands/issues"
   },
   "homepage": "https://docs.senao.me/docs-islands/vitepress",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "lint": "eslint . --config ./eslint.config.mjs --fix --cache",
-    "typecheck": "tsc --noEmit && pnpm -F=@docs-islands/vitepress-fixtures typecheck",
+    "lint:package": "publint ./dist --strict --pack pnpm",
+    "typecheck": "tsc --noEmit",
     "build": "rolldown --config rolldown.config.ts",
     "build:watch": "enableClientRuntimeSourcemap=1 rolldown --config rolldown.config.ts --watch",
     "changelog": "tsx scripts/changelog.ts",
@@ -74,6 +78,7 @@
     "eslint": "catalog:lint",
     "@typescript-eslint/parser": "catalog:lint",
     "@docs-islands/eslint-config": "workspace:*",
+    "publint": "catalog:lint",
     "@babel/generator": "catalog:dev",
     "@babel/parser": "catalog:dev",
     "@babel/traverse": "catalog:dev",
@@ -86,7 +91,7 @@
     "picocolors": "catalog:dev",
     "rolldown": "catalog:dev",
     "rolldown-plugin-dts": "catalog:dev",
-    "rollup-plugin-license": "catalog:dev",
+    "@docs-islands/plugin-license": "workspace:*",
     "vitepress": "catalog:frameworks",
     "react": "catalog:dev",
     "react-dom": "catalog:dev",
@@ -123,7 +128,6 @@
     "./client": "./src/client/index.ts",
     "./react": "./src/node/react/index.ts",
     "./react/client": "./src/client/react/index.ts",
-    "./client/types": "./types/client.d.ts",
     "./package.json": "./package.json",
     "./utils/client/logger": "./utils/logger.ts",
     "./shared/client/runtime": "./src/shared/client-runtime.ts",
