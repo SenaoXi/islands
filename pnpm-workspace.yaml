@@ -71,7 +71,7 @@ catalogs:
     'es-module-lexer': '^1.7.0'
     'magic-string': '^0.30.17'
     'markdown-it': '^14.1.0'
-    'parse5': '7.2.1'
+    'parse5': '8.0.0'
     'pathe': '^2.0.3'
     'picocolors': '1.1.1'
     '@babel/generator': '^7.28.0'
